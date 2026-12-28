@@ -195,7 +195,7 @@ mark{background:var(--hl);color:inherit;border-radius:3px}
 @media (pointer:coarse){[lang=ar]{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,#lex [lang=ar]{-webkit-user-select:text;user-select:text}}
 #lexback{position:fixed;inset:0;z-index:30;background:#04140f66}
 #lexmark{position:fixed;z-index:31;background:#e3c16f73;border-radius:5px;pointer-events:none}
-#lex{position:fixed;z-index:32;inset:auto 0 0;margin:auto;max-width:680px;max-height:72vh;display:flex;flex-direction:column;background:var(--page);color:var(--ink);border:2px solid var(--gold);border-bottom:0;border-radius:18px 18px 0 0;overflow:hidden;box-shadow:0 -8px 40px #0006;direction:ltr;text-align:left}
+#lex{position:fixed;z-index:32;inset:0;margin:auto;width:calc(100% - 24px);height:fit-content;max-width:680px;max-height:78vh;max-height:78dvh;display:flex;flex-direction:column;background:var(--page);color:var(--ink);border:2px solid var(--gold);border-radius:18px;overflow:hidden;box-shadow:0 10px 50px #0008;direction:ltr;text-align:left}
 #lex header{display:flex;align-items:center;gap:12px;padding:8px 8px 8px 18px;background:var(--deep);color:#fff}
 #lex header b{font-size:1.75rem;line-height:1.4;color:var(--gold)}#lex header span{flex:1;font-size:.9rem;color:#dbe9e3}
 #lex button{border:0;background:none;color:inherit;min-height:44px}
