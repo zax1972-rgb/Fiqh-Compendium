@@ -145,7 +145,7 @@ mark{background:var(--hl);color:inherit;border-radius:3px}
 .cells details.dl[open]>summary::before{transform:rotate(-135deg) translate(-2px,-2px)}
 .cells details.dl[open]>summary,.cells details.dl>summary:hover{background:var(--c);color:#fff}
 .dl .ev{padding:12px 0 2px}.dl .ev+.ev{margin-top:12px;border-top:1px solid var(--rule)}
-.dl .kd{font:600 .88rem/1.5 var(--ui);color:var(--soft)}.dl .kd [lang=ar]{font-size:1.05rem}.dl a.kd{color:var(--c)}
+.dl .kd{font:600 .88rem/1.5 var(--ui);color:var(--soft)}.dl .kd [lang=ar]{font-size:1.05rem}.dl a.kd,.dl .kd a{color:var(--c)}.dl .kd small{font-weight:400;font-size:1em}
 .cells .dl .ev p,.cells .dl .note{margin:4px 0 0;padding:0}.cells .dl .ev blockquote{margin:8px 0 0}
 .dl .src{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:8px}.dl .src small{color:var(--soft);font:.85rem/1.5 var(--ui)}
 @media print{.cells details.dl>summary{border:0;padding:0}}

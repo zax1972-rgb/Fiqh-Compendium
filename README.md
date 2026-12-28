@@ -17,4 +17,6 @@ The short summaries and the choice of evidence (daleel) were made by an AI from 
 - `lib/`: the full text of the eight books, page by page
 - `index.html`, `style.css`, `app.js`: the website
 
+Extra evidence and hadith numbers were looked up in al-Maktabah al-Shamilah (shamela.ws).
+
 Texts: al-Maktabah al-Shamilah through the [OpenITI corpus](https://github.com/OpenITI), CC BY-NC-SA 4.0 (non-commercial).
