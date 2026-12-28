@@ -12,6 +12,7 @@ The four Sunni schools of law side by side, in Arabic and English, arranged in t
 The short summaries were written by an AI from the cited pages. They are study notes, not fatwas, and need checking by a qualified teacher.
 
 - `data.json`: the chapters, issues, opinions and references
+- `near.json`: branch issues that follow each cited passage in the books
 - `lib/`: the full text of the eight books, page by page
 - `index.html`, `style.css`, `app.js`: the website
 
