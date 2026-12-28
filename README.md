@@ -20,3 +20,8 @@ The short summaries and the choice of evidence (daleel) were made by an AI from 
 Extra evidence and hadith numbers were looked up in al-Maktabah al-Shamilah (shamela.ws).
 
 Texts: al-Maktabah al-Shamilah through the [OpenITI corpus](https://github.com/OpenITI), CC BY-NC-SA 4.0 (non-commercial).
+
+## Lane's Lexicon and offline use
+Press and hold any Arabic word to read it in Edward Lane's Arabic-English Lexicon (`lex.js`, data in `lex/`). A program matched the words to their roots, so some open the wrong entry. Names and small grammar words get a short note written by the AI, not by Lane. Lane's text: the GPL-licensed Mujamalat dictionary data. Matching used the GPL Buckwalter morphological lexicon.
+
+`offline.js`, `sw.js`, `manifest.webmanifest` and `offline-files.json` let the site be installed and used without the internet.
