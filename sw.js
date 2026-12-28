@@ -12,7 +12,7 @@ self.addEventListener('fetch',e=>{
    try{const r=await late(fetch(q),4000);return r.ok?r:old}catch(x){return old}
   }
   const hit=await c.match(q);
-  if(hit&&(u.search||!/\/(app|lex|offline)\.js$|\.css$/.test(u.pathname)))return hit;
+  if(hit&&(u.search||!/\/(app|lex|offline|visitors)\.js$|\.css$/.test(u.pathname)))return hit;
   try{return await fetch(q)}catch(x){const o=await c.match(q,{ignoreSearch:true});if(o)return o;throw x}
  })());
 });
